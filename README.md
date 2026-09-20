@@ -149,7 +149,18 @@ Long term, I want to work on systems where software can reason about problems, a
 </details>
 
 <br>
+### 🏆 Certifications & Credentials
 
+[![Oracle Cloud](https://img.shields.io/badge/Oracle_Certified-AI_Foundations_Associate-F80000?style=for-the-badge&logo=oracle&logoColor=white)](https://catalog-education.oracle.com/pls/certview/sharebadge?id=8E1CE87AF9584CF92BC7B53C3328173FD254A926DC5C6F3D8CD16CCDF701516E)
+
+<details>
+  <summary><b>Oracle Cloud Infrastructure Certified AI Foundations Associate (2024)</b></summary>
+  <br>
+
+  - **Issuer:** Oracle University
+  - **Core Areas:** Generative AI, Machine Learning Foundations, OCI AI & Cognitive Services, Cloud AI Architecture
+  - **Credential Link:** [Verify on Oracle / Badgr](https://catalog-education.oracle.com/pls/certview/sharebadge?id=8E1CE87AF9584CF92BC7B53C3328173FD254A926DC5C6F3D8CD16CCDF701516E)
+</details>
 ### 🌐 Connect
 
 [🌍 Portfolio](https://roshannale-dev.vercel.app/) · [💼 LinkedIn](https://www.linkedin.com/in/roshan-nale-551006316/) · [🐙 GitHub](https://github.com/kab5DeR4)
